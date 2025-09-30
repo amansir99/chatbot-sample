@@ -1,31 +1,43 @@
 # SmartChat
 
-SmartChat is an AI-powered chatbot built with Next.js, Tailwind CSS, and Gemini AI API.
+SmartChat is an AI-powered chat application built with Next.js.
 
 ## Getting Started
 
-1. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-2. **Set up Gemini API key:**
-   - Copy `.env.example` to `.env.local` and add your Gemini API key.
-   - Get your key from [Google AI Studio](https://aistudio.google.com/app/apikey).
-3. **Run the development server:**
-   ```bash
-   npm run dev
-   ```
-4. Open [http://localhost:3000](http://localhost:3000) to use SmartChat.
+To run this project locally, follow these steps:
 
-## Features
-- Modern chat UI
-- Real AI responses using Gemini API
-- Built with Next.js App Router and TypeScript
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/Developer99aman/SmartChat.git
+    cd SmartChat
+    ```
 
-## Customization
-- Edit `src/app/page.tsx` for UI changes
-- API logic in `src/app/api/chat/route.ts`
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
 
----
+3.  **Set up your API Key:**
+    Rename the `.env.example` file to `.env.local` and paste your Gemini API key.
+    ```
+    GEMINI_API_KEY=YOUR_GEMINI_API_KEY_HERE
+    ```
+    This API key is essential for the application to function correctly, especially when deploying or publishing your project.
 
-*This project was bootstrapped with create-next-app.*
+4.  **Run the development server:**
+    ```bash
+    npm run dev
+    ```
+    or
+5.  **Run the development server:**
+    ```bash
+    npm run build
+    npm start
+    ```
+    both commands to run the project
+
+    Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+## Deployment
+
+This project can be easily deployed to Vercel. Make sure your `GEMINI_API_KEY` is correctly configured in your deployment environment variables.
